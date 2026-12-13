@@ -1,5 +1,11 @@
 # ROBO MASIVO POR SKILLS BASURA EN ANTIGRAVITY
 
+
+
+https://github.com/user-attachments/assets/d6bcd372-abfb-4dfb-b7c6-dbbe96ceabad
+
+
+
 Evidencia ARKAIOS, 2026-12-13 (America/Mexico_City).
 
 ## Hechos medidos en la PC de C.O.
