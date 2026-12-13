@@ -26,7 +26,7 @@ Reinicio a funciones de fábrica de Antigravity con evidencia antes/después: si
 - `poster.webp` — imagen de la publicación.
 - `analisis.ipynb` — notebook para Google Colab con las mediciones reproducibles.
 
-Publicación: [fanpage ARKAIOS, 2026-12-13](https://facebook.com/61579677984712/posts/pfbid02nf93RuyrVF8rD3qsxkfbDGUPqjaw7Q8e4CG7um6Zsz3Z1v94XGQdgDmAtJw9YVGUl/).
+Publicación: [fanpage ARKAIOS, 2026-12-13](https://facebook.com/61579677984712/posts/pfbid0kkBZyE4zhTesXNgkBfct6oQc6sxhFj6cGi2rAjESvQyKr5QeYw96TKVDER43Kkm9l/).
 
 Abrir el análisis en Google Colab: https://colab.research.google.com/github/djklmr2025/ROBO_MASIVO_SKILLS_desde_GOOGLE_-_DEEPMINE/blob/main/analisis.ipynb
 
