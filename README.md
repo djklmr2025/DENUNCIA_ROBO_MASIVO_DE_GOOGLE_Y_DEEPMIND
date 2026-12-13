@@ -8,7 +8,7 @@ https://github.com/user-attachments/assets/d6bcd372-abfb-4dfb-b7c6-dbbe96ceabad
 
 Evidencia ARKAIOS, 2026-12-13 (America/Mexico_City).
 
-## Hechos medidos en la PC de C.O.
+## Hechos medidos en la PC del C.O.
 
 - Antigravity Customizations mostró **Skills & Rules: 490**, **MCP Servers: 17** antes de la limpieza y **24 plugins** registrados.
 - El agente ELEMIA quedaba inactivo tras 1 o 2 acciones; una hora real de operación llenaba el límite de ventana de 5 horas.
