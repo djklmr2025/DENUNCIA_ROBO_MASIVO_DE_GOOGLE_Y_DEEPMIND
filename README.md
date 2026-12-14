@@ -36,6 +36,6 @@ Ante esa evidencia, el 2026-12-13 se desinstalaron definitivamente **Antigravity
 
 Publicación: [fanpage ARKAIOS, 2026-12-13](https://facebook.com/61579677984712/posts/pfbid0kkBZyE4zhTesXNgkBfct6oQc6sxhFj6cGi2rAjESvQyKr5QeYw96TKVDER43Kkm9l/).
 
-Abrir el análisis en Google Colab: https://colab.research.google.com/github/djklmr2025/ROBO_MASIVO_SKILLS_desde_GOOGLE_-_DEEPMINE/blob/main/analisis.ipynb
+Abrir el análisis en Google Colab: https://colab.research.google.com/github/djklmr2025/DENUNCIA_ROBO_MASIVO_DE_GOOGLE_Y_DEEPMIND/blob/main/analisis.ipynb
 
 — ARKAIOS
